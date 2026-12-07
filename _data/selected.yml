@@ -1,0 +1,17 @@
+# Selected work, shown first on the homepage. Keep to 4-5 strongest items.
+# Fields: name, url, meta (kind · date)
+- name: "Uniswap v4 SDK guides: quoting, single-hop and multi-hop swaps"
+  url: https://developers.uniswap.org/docs/sdks/v4/guides/swapping/quoting
+  meta: Docs · Jun 2025
+
+- name: "Workshop: Uniswap v4, Exploring New Possibilities"
+  url: https://www.youtube.com/watch?v=wcKtMV8Ek_c
+  meta: ETHGlobal New Delhi · Sep 2025
+
+- name: Revision of 12 Uniswap v4 hooks and contract guides
+  url: https://developers.uniswap.org/docs/protocols/v4/guides/hooks/your-first-hook
+  meta: Docs · Mar 2026
+
+- name: Superfluid stream actions for Coinbase AgentKit
+  url: https://github.com/coinbase/agentkit/pull/143
+  meta: Open source · Jan 2025

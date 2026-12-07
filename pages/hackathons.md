@@ -7,7 +7,9 @@ content-type: static
 
 <div class="manuscript-numbered">
 
-Weekend builds, mostly at ETHGlobal — plus mentor and judge slots.
+{% assign built_count = site.data.hackathons | where: "role", "built" | size %}
+{% assign advisory_count = site.data.hackathons | size | minus: built_count %}
+{{ built_count }} weekend builds, mostly at ETHGlobal, and {{ advisory_count }} events as a mentor or judge, most of them for Uniswap.
 
 {% include Ornament.html %}
 

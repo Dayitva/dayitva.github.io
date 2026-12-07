@@ -184,7 +184,45 @@ title: Deck
             opacity: 0.05;
             background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
         }
-    
+
+        /* Flow mode: phones and portrait screens. The 1920x1080 stage would
+           shrink to a sliver, so slides reflow into a vertical scroll instead.
+           Keep this query in sync with FLOW_QUERY in the script. */
+        @media (max-width: 900px), (max-aspect-ratio: 1/1) {
+            html, body { height: auto; overflow: auto; background: #f4f4f4; }
+            html { scroll-snap-type: y proximity; }
+            .deck-viewport { position: static; overflow: visible; }
+            .deck-stage { position: static; width: 100%; height: auto; transform: none !important; box-shadow: none; }
+            .slide { position: relative; display: flex; min-height: 100vh; min-height: 100svh; scroll-snap-align: start; }
+            .slide + .slide .theme-container { border-top: 3px solid #111; }
+            .theme-container { padding: 84px 20px 72px; min-height: 100vh; min-height: 100svh; height: auto; overflow: hidden; }
+            .centered-content { height: auto; flex: 1; }
+
+            h1 { font-size: clamp(64px, 21vw, 120px); margin-bottom: 24px; }
+            h2 { font-size: clamp(48px, 14vw, 80px); margin-bottom: 24px; }
+            h3 { font-size: 26px; margin-bottom: 12px; }
+            .theme-container p { font-size: 17px !important; margin-bottom: 14px; }
+            .theme-container h1 + p, .theme-container h2 + p { font-size: 24px !important; line-height: 1.25; }
+            .theme-container p br { display: none; }
+            .theme-container h1 + p br { display: inline; }
+            li { font-size: 18px; margin-bottom: 14px; padding-left: 20px; overflow-wrap: anywhere; }
+            ul[style] { line-height: 1.5 !important; }
+            .sub-text { font-size: 15px; }
+
+            .grid-2 { grid-template-columns: 1fr; gap: 28px; width: 100%; }
+            .item-box { padding: 18px 20px; border-width: 3px; box-shadow: 6px 6px 0 #111; margin-bottom: 20px; }
+            .item-box p { margin-bottom: 0; }
+            .item-meta { font-size: 13px; margin-bottom: 6px; }
+            .work-card-link:hover .item-box { transform: none; box-shadow: 6px 6px 0 #e92026; }
+
+            .shape-red { top: 64px; right: 20px; width: 96px; height: 96px; }
+            .shape-yellow { bottom: 96px; right: 20px; width: 120px; height: 120px; }
+            .shape-blue { bottom: 40px; left: 20px; width: 180px; height: 32px; }
+
+            .deck-home-link { top: 16px; left: 16px; padding: 8px 14px; font-size: 13px; }
+            .nav-overlay { display: none; }
+        }
+
     </style>
 </head>
 <body>
@@ -198,7 +236,7 @@ title: Deck
                 <div class="theme-container">
                     <div class='shape-red'></div><div class='shape-blue'></div><div class='shape-yellow'></div>
                     <div class="centered-content">
-                        <h1 class='reveal'>dayitva<br>goel</h1><p class='reveal' style='font-size:48px; font-weight: 700;'>web3 engineer &<br>developer support specialist.</p><p class='reveal' style='font-size: 28px;'>building the future of decentralized protocols and empowering developers<br>across the ethereum ecosystem.</p>
+                        <h1 class='reveal'>dayitva<br>goel</h1><p class='reveal' style='font-size:48px; font-weight: 700;'>developer relations &<br>docs engineer.</p><p class='reveal' style='font-size: 28px;'>i help developers ship on new protocols, through documentation,<br>direct support and hackathons.</p>
                     </div>
                 </div>
             </section>
@@ -208,7 +246,7 @@ title: Deck
                 <div class="theme-container">
                     
                     <div class="centered-content">
-                        <h2 class='reveal'>profile.</h2><p class='reveal' style='font-size: 42px; font-weight: 700; max-width: 1400px;'>i have deep experience across uniswap, smart contract development, security research, and developer education.</p><p class='reveal' style='font-size: 32px; color: #555; max-width: 1400px;'>i've worked closely with ecosystem teams on protocol integrations, developer tooling, technical documentation, and hackathon support across ethereum and related ecosystems.</p>
+                        <h2 class='reveal'>profile.</h2><p class='reveal' style='font-size: 42px; font-weight: 700; max-width: 1400px;'>at uniswap i wrote the v4 sdk swap guides, answered 2,000+ developer questions and reviewed 60+ community contributions to the docs.</p><p class='reveal' style='font-size: 32px; color: #555; max-width: 1400px;'>i worked with teams such as lido, 0x and etherfi on their integrations, ran workshops and weekly developer syncs, and have mentored or judged at 16 hackathons. open to developer relations, developer experience and docs roles, remote from india.</p>
                     </div>
                 </div>
             </section>
@@ -218,7 +256,7 @@ title: Deck
                 <div class="theme-container">
                     
                     <div class="centered-content">
-                        <h2 class='reveal'>work.</h2><div class='grid-2'><div class='reveal'><a href="https://uniswap.org" target="_blank" rel="noopener" class="work-card-link"><div class='item-box'><div class='item-meta'>jan 2025 - apr 2026</div><h3>uniswap foundation &amp; labs ↗</h3><p style='font-size:28px'>developer support associate / consultant</p></div></a><a href="https://questbook.app" target="_blank" rel="noopener" class="work-card-link"><div class='item-box'><div class='item-meta'>jan 2023 - jun 2023</div><h3>questbook ↗</h3><p style='font-size:28px'>web3 swe</p></div></a></div><div class='reveal'><a href="https://www.iiit.ac.in" target="_blank" rel="noopener" class="work-card-link"><div class='item-box'><div class='item-meta'>jan 2023 - apr 2023</div><h3>iiit hyderabad ↗</h3><p style='font-size:28px'>teaching assistant</p></div></a><a href="https://github.com/Dayitva" target="_blank" rel="noopener" class="work-card-link"><div class='item-box'><div class='item-meta'>aug 2021 - jan 2023</div><h3>liquibrium ↗</h3><p style='font-size:28px'>co-founder</p></div></a></div></div>
+                        <h2 class='reveal'>work.</h2><div class='grid-2'><div class='reveal'><a href="https://uniswap.org" target="_blank" rel="noopener" class="work-card-link"><div class='item-box'><div class='item-meta'>jan 2025 - apr 2026</div><h3>uniswap foundation &amp; labs ↗</h3><p style='font-size:28px'>developer support associate / consultant</p></div></a><a href="https://questbook.app" target="_blank" rel="noopener" class="work-card-link"><div class='item-box'><div class='item-meta'>jan 2023 - jun 2023</div><h3>questbook ↗</h3><p style='font-size:28px'>web3 swe</p></div></a></div><div class='reveal'><a href="https://www.iiit.ac.in" target="_blank" rel="noopener" class="work-card-link"><div class='item-box'><div class='item-meta'>jan 2023 - apr 2023</div><h3>iiit hyderabad ↗</h3><p style='font-size:28px'>teaching assistant</p></div></a><a href="https://github.com/Dayitva/StableSwap" target="_blank" rel="noopener" class="work-card-link"><div class='item-box'><div class='item-meta'>aug 2021 - jan 2023</div><h3>liquibrium ↗</h3><p style='font-size:28px'>co-founder</p></div></a></div></div>
                     </div>
                 </div>
             </section>
@@ -228,7 +266,7 @@ title: Deck
                 <div class="theme-container">
                     
                     <div class="centered-content">
-                        <h2 class='reveal'>community.</h2><div class='grid-2'><div class='reveal'><h3>fellowships</h3><ul><li><strong>antler india</strong><br><span class='sub-text'>selected for the first cohort (8 out of 2,400+ applications).</span></li><li><strong>tezos india 2.0</strong><br><span class='sub-text'>8-week program selecting 30 fellows to build on tezos.</span></li><li><strong>gitcoin kernel block 3</strong><br><span class='sub-text'>gathering ~250 builders to connect and ship together.</span></li></ul></div><div class='reveal'><h3>volunteering</h3><ul><li><strong>stanford code in place</strong><br><span class='sub-text'>section leader (2021-2026)<br>taught python to weekly sections of 8-10 students worldwide, ran student hangouts, and gave feedback.</span></li><li><strong><a href='https://schoolhouse.world/u/18514' target='_blank' rel='noopener'>schoolhouse.world ↗</a></strong><br><span class='sub-text'>volunteer tutor (2021-present)<br>certified in trigonometry, pre-calculus and sat prep; tutored learners across 6 countries.</span></li></ul></div></div>
+                        <h2 class='reveal'>community.</h2><div class='grid-2'><div class='reveal'><h3>fellowships</h3><ul><li><strong>antler india</strong><br><span class='sub-text'>selected for the first cohort (19 founders from 2,400+ applications).</span></li><li><strong>tezos india 2.0</strong><br><span class='sub-text'>8-week program selecting 30 fellows to build on tezos.</span></li><li><strong>gitcoin kernel block 3</strong><br><span class='sub-text'>gathering ~250 builders to connect and ship together.</span></li></ul></div><div class='reveal'><h3>volunteering</h3><ul><li><strong>stanford code in place</strong><br><span class='sub-text'>section leader (2021-2026)<br>taught python to weekly sections of 10-15 students worldwide, ran student hangouts, and gave feedback.</span></li><li><strong><a href='https://schoolhouse.world/u/18514' target='_blank' rel='noopener'>schoolhouse.world ↗</a></strong><br><span class='sub-text'>volunteer tutor (2021-present)<br>certified in trigonometry, pre-calculus and sat prep; tutored learners across 6 countries.</span></li></ul></div></div>
                     </div>
                 </div>
             </section>
@@ -238,7 +276,7 @@ title: Deck
                 <div class="theme-container">
                     
                     <div class="centered-content">
-                        <h2 class='reveal'>hackathons.</h2><div class='grid-2'><div class='reveal'><h3>built</h3><ul><li><strong><a href='https://ethglobal.com/showcase/lifeline-mygz6' target='_blank' rel='noopener'>lifeline ↗</a></strong> — ethglobal tokyo</li><li><strong><a href='https://ethglobal.com/showcase/cleverly-using-money-pogqu' target='_blank' rel='noopener'>cleverly using money ↗</a></strong> — ethglobal buenos aires</li><li><strong><a href='https://ethglobal.com/showcase/liquid-kzmsj' target='_blank' rel='noopener'>liquid++ ↗</a></strong> — ethglobal bangkok</li><li><strong><a href='https://ethglobal.com/showcase/betonbuild-rsvjq' target='_blank' rel='noopener'>betonbuild ↗</a></strong> — ethglobal singapore</li><li><strong><a href='https://ethglobal.com/showcase/reputation-microrollup-827e5' target='_blank' rel='noopener'>reputation microrollup ↗</a></strong> — ethindia</li><li><strong><a href='https://ethglobal.com/showcase/safeguard-5uav2' target='_blank' rel='noopener'>safeguard ↗</a></strong> — ethindia (top 10 finalist)</li></ul></div><div class='reveal'><h3>mentored</h3><ul><li><strong><a href='/hackathons' target='_blank' rel='noopener'>ethglobal hackathons ↗</a></strong><br><span class='sub-text'>mumbai, tokyo, cannes, new delhi, new york, taipei</span></li><li><strong><a href='/hackathons' target='_blank' rel='noopener'>hackmoney 2026 ↗</a></strong></li><li><strong><a href='/hackathons' target='_blank' rel='noopener'>octant defi hackathon ↗</a></strong></li><li><strong><a href='/hackathons' target='_blank' rel='noopener'>base batches 001 ↗</a></strong></li><li><strong><a href='/hackathons' target='_blank' rel='noopener'>eigen games 2025 ↗</a></strong></li></ul></div></div>
+                        <h2 class='reveal'>hackathons.</h2><div class='grid-2'><div class='reveal'><h3>built</h3><ul><li><strong><a href='https://ethglobal.com/showcase/lifeline-mygz6' target='_blank' rel='noopener'>lifeline ↗</a></strong> — ethglobal tokyo</li><li><strong><a href='https://ethglobal.com/showcase/cleverly-using-money-pogqu' target='_blank' rel='noopener'>cleverly using money ↗</a></strong> — ethglobal buenos aires</li><li><strong><a href='https://ethglobal.com/showcase/liquid-kzmsj' target='_blank' rel='noopener'>liquid++ ↗</a></strong> — ethglobal bangkok</li><li><strong><a href='https://ethglobal.com/showcase/betonbuild-rsvjq' target='_blank' rel='noopener'>betonbuild ↗</a></strong> — ethglobal singapore</li><li><strong><a href='https://ethglobal.com/showcase/reputation-microrollup-827e5' target='_blank' rel='noopener'>reputation microrollup ↗</a></strong> — ethindia</li><li><strong><a href='https://ethglobal.com/showcase/safeguard-5uav2' target='_blank' rel='noopener'>safeguard ↗</a></strong> — ethindia (top 10 finalist)</li></ul></div><div class='reveal'><h3>mentored</h3><ul><li><strong><a href='/hackathons' target='_blank' rel='noopener'>ethglobal hackathons ↗</a></strong><br><span class='sub-text'>mumbai (also official ethglobal judge), tokyo, cannes, new delhi, new york, taipei</span></li><li><strong><a href='/hackathons' target='_blank' rel='noopener'>hackmoney 2026 ↗</a></strong></li><li><strong><a href='/hackathons' target='_blank' rel='noopener'>octant defi hackathon ↗</a></strong></li><li><strong><a href='/hackathons' target='_blank' rel='noopener'>base batches 001 ↗</a></strong></li><li><strong><a href='/hackathons' target='_blank' rel='noopener'>eigen games 2025 ↗</a></strong></li></ul></div></div>
                     </div>
                 </div>
             </section>
@@ -248,7 +286,7 @@ title: Deck
                 <div class="theme-container">
                     <div class='shape-red'></div><div class='shape-blue'></div><div class='shape-yellow'></div>
                     <div class="centered-content">
-                        <h1 class='reveal'>contact<br>me.</h1><ul class='reveal' style='font-size:36px; line-height: 2;'><li>github: <strong><a href='https://github.com/Dayitva'>github.com/dayitva</a></strong></li><li>x: <strong><a href='https://x.com/dayitvagoel'>x.com/dayitvagoel</a></strong></li><li>linkedin: <strong><a href='https://linkedin.com/in/dayitvagoel'>linkedin.com/in/dayitvagoel</a></strong></li><li>email: <strong><a href='mailto:dayitvagoel@gmail.com'>dayitvagoel@gmail.com</a></strong></li></ul>
+                        <h1 class='reveal'>contact<br>me.</h1><ul class='reveal' style='font-size:36px; line-height: 2;'><li>github: <strong><a href='https://github.com/Dayitva'>github.com/dayitva</a></strong></li><li>x: <strong><a href='https://x.com/dayitva_goel'>x.com/dayitva_goel</a></strong></li><li>linkedin: <strong><a href='https://linkedin.com/in/dayitvagoel'>linkedin.com/in/dayitvagoel</a></strong></li><li>email: <strong><a href='mailto:dayitvagoel@gmail.com'>dayitvagoel@gmail.com</a></strong></li></ul>
                     </div>
                 </div>
             </section>
@@ -262,6 +300,9 @@ title: Deck
     </div>
     <script>
         
+        // Keep in sync with the flow-mode @media query in the stylesheet.
+        const FLOW_QUERY = '(max-width: 900px), (max-aspect-ratio: 1/1)';
+
         class SlidePresentation {
             constructor() {
                 this.slides = document.querySelectorAll('.slide');
@@ -269,13 +310,52 @@ title: Deck
                 this.stage = document.getElementById('deckStage');
                 this.counter = document.getElementById('slideCounter');
                 this.progressFill = document.getElementById('progressFill');
-                
+                this.flow = window.matchMedia(FLOW_QUERY);
+
                 this.setupStageScale();
                 this.setupKeyboardNav();
+                this.setupSwipe();
                 this.setupParallax();
-                
+                this.setupFlow();
+
                 window.addEventListener('resize', () => this.setupStageScale());
+                this.flow.addEventListener('change', () => { if (!this.flow.matches) this.showSlide(this.currentSlide); });
                 setTimeout(() => this.showSlide(0), 100);
+            }
+
+            // In flow mode slides scroll natively: reveal each as it enters
+            // the viewport and drive the progress bar from scroll position.
+            setupFlow() {
+                const io = new IntersectionObserver((entries) => {
+                    if (!this.flow.matches) return;
+                    entries.forEach(e => {
+                        if (!e.isIntersecting) return;
+                        e.target.classList.add('visible');
+                        this.currentSlide = [...this.slides].indexOf(e.target);
+                    });
+                }, { threshold: 0.2 });
+                this.slides.forEach(s => io.observe(s));
+
+                window.addEventListener('scroll', () => {
+                    if (!this.flow.matches || !this.progressFill) return;
+                    const max = document.documentElement.scrollHeight - window.innerHeight;
+                    this.progressFill.style.width = `${max > 0 ? (window.scrollY / max) * 100 : 0}%`;
+                }, { passive: true });
+            }
+
+            // Paged mode on touch screens (landscape tablets): swipe to turn.
+            setupSwipe() {
+                let x0 = null, y0 = null;
+                window.addEventListener('touchstart', (e) => {
+                    x0 = e.touches[0].clientX; y0 = e.touches[0].clientY;
+                }, { passive: true });
+                window.addEventListener('touchend', (e) => {
+                    if (x0 === null || this.flow.matches) return;
+                    const dx = e.changedTouches[0].clientX - x0;
+                    const dy = e.changedTouches[0].clientY - y0;
+                    x0 = null;
+                    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) dx < 0 ? this.next() : this.prev();
+                });
             }
 
             setupStageScale() {
@@ -308,6 +388,11 @@ title: Deck
 
             showSlide(index) {
                 if (index < 0 || index >= this.slides.length) return;
+                if (this.flow.matches) {
+                    if (index !== this.currentSlide) this.slides[index].scrollIntoView({ behavior: 'smooth' });
+                    this.currentSlide = index;
+                    return;
+                }
                 this.slides.forEach(s => s.classList.remove('active', 'visible'));
                 this.currentSlide = index;
                 this.slides[index].classList.add('active');

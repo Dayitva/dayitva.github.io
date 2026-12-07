@@ -29,8 +29,11 @@ baseurl: ""
 # If you are deleting this, make sure you remove it from HTML files too 
 heading: Dayitva # Change this 
 content: Dayitva
+description: >-
+  Dayitva Goel: developer relations and docs engineer. Wrote Uniswap v4 SDK guides,
+  supported teams building on v4, and mentored or judged at 16 hackathons.
 copyright:  
-  year: © 2025
+  year: © 2026
   msg: Dayitva Goel
 
 # Set title and content for private & broken link tooltop

@@ -15,6 +15,8 @@
     - Optional workshop_youtube on advisory rows: small button under the role line.
     - role: workshop: render "— {affiliation}" under the workshop title.
     - Built: no affiliation handling today.
+    - Optional extra_roles (list of {affiliation, role}) on advisory rows: each is
+      appended to the label, e.g. "Uniswap Mentor & Judge · ETHGlobal Judge".
 {%- endcomment -%}
 
 {%- assign entry = include.entry -%}
@@ -38,6 +40,13 @@
 {%- else -%}
     {%- assign label = role_label -%}
 {%- endif -%}
+
+{%- for extra in entry.extra_roles -%}
+    {%- if extra.role == "mentored" -%}{%- assign extra_label = "Mentor" -%}
+    {%- elsif extra.role == "judged" -%}{%- assign extra_label = "Judge" -%}
+    {%- else -%}{%- assign extra_label = "Mentor & Judge" -%}{%- endif -%}
+    {%- assign label = label | append: " · " | append: extra.affiliation | append: " " | append: extra_label -%}
+{%- endfor -%}
 
 {%- if entry.url -%}<a class="section-feed-row hackathon-row" href="{{ entry.url }}">{%- else -%}<div class="section-feed-row hackathon-row">{%- endif -%}
     {% include RingMarker.html %}

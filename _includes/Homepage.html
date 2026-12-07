@@ -3,8 +3,15 @@
         <h1 class="jumbo">{{ site.data.about.name | downcase | replace: " ", "<br>" }}<span class="jumbo-dot">.</span></h1>
         <p class="home-tagline">{{ site.data.about.tagline | downcase | replace: " | ", " &amp;<br>" }}</p>
         <p class="home-bio">{{ site.data.about.bio }}</p>
+        {%- if site.data.about.availability and site.data.about.availability != "" -%}
+        <p class="home-availability">{{ site.data.about.availability }}</p>
+        {%- endif -%}
         <div class="home-social">
+        {%- if site.data.about.cta_url -%}
+            <a class="home-cta" href="{{ site.data.about.cta_url }}">{{ site.data.about.cta_label }}</a>
+        {%- endif -%}
         {%- for link in site.data.social -%}
+            {%- if link.label == "Email" and site.data.about.cta_url -%}{%- continue -%}{%- endif -%}
             {%- if link.url and link.url != "" -%}
                 <a href="{{ link.url }}">{{ link.label }}</a>
             {%- endif -%}
@@ -19,6 +26,20 @@
 </div>
 
 {% include Ornament.html %}
+
+<section class="mini-feed home-selected">
+    <div class="mini-feed-head">
+        <h5>Selected work</h5>
+        <a class="mini-feed-more" href="{{ site.baseurl }}/about">see all →</a>
+    </div>
+    {%- for item in site.data.selected -%}
+        <a class="mini-feed-row" href="{{ item.url }}">
+            {% include RingMarker.html %}
+            <span class="mini-feed-title">{{ item.name }}</span>
+            <span class="mini-feed-meta">{{ item.meta }}</span>
+        </a>
+    {%- endfor -%}
+</section>
 
 <div class="home-feeds">
 

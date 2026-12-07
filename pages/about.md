@@ -7,10 +7,20 @@ content-type: static
 
 <div class="manuscript-numbered">
 
-<p class="home-bio">{{ site.data.about.about }}</p>
+{% for para in site.data.about.about %}
+<p class="home-bio">{{ para }}</p>
+{% endfor %}
+
+{% if site.data.about.availability and site.data.about.availability != "" %}
+<p class="home-availability">{{ site.data.about.availability }}</p>
+{% endif %}
 
 <div class="home-social">
+{%- if site.data.about.cta_url -%}
+  <a class="home-cta" href="{{ site.data.about.cta_url }}">{{ site.data.about.cta_label }}</a>
+{%- endif -%}
 {%- for link in site.data.social -%}
+  {%- if link.label == "Email" and site.data.about.cta_url -%}{%- continue -%}{%- endif -%}
   {%- if link.url and link.url != "" -%}
     <a href="{{ link.url }}">{{ link.label }}</a>
   {%- endif -%}
@@ -22,6 +32,11 @@ content-type: static
 {% assign work_items = site.data.work | where: "category", "work" %}
 <h3 class="section-heading">Work</h3>
 {% include SectionFeed.html data=work_items kind="work" %}
+
+{% include Ornament.html %}
+
+<h3 class="section-heading">Open source</h3>
+{% include SectionFeed.html data=site.data.opensource kind="link" %}
 
 {% include Ornament.html %}
 
