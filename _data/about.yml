@@ -3,20 +3,38 @@
 name: Dayitva Goel
 
 # One-line tagline. Kept short (under ~60 chars reads cleanly).
-# TODO: replace with your own.
-tagline: Web3 Engineer | Developer Support Specialist 
+# " | " renders as "&" plus a line break on the homepage.
+tagline: Developer Relations | Docs Engineer
 
-# Short bio. 2-3 sentences. TODO: replace with your own voice.
+# Short bio for the homepage. 2-3 sentences.
 bio: >-
-  Web3 engineer and developer support specialist with experience across Uniswap, 
-  smart contract development, security research, and developer education. 
-  Worked with ecosystem teams on protocol integrations, developer tooling, 
-  technical documentation, and hackathon support across Ethereum and related ecosystems.
+  I help developers ship on new protocols. At Uniswap I spent 16 months
+  supporting teams building on v4: I wrote the v4 SDK swap guides, answered
+  2,000+ developer questions, and reviewed 60+ community contributions to the docs.
+  I have mentored or judged at 16 hackathons and built at 11.
 
-# Longer "About" copy used on /about. Multiple paragraphs OK.
-# TODO: replace with your own.
-about: >-
-  Web3 engineer and developer support specialist with experience across Uniswap, 
-  smart contract development, security research, and developer education. 
-  Worked with ecosystem teams on protocol integrations, developer tooling, 
-  technical documentation, and hackathon support across Ethereum and related ecosystems.
+# One line under the bio saying what you are looking for. Set to "" to hide.
+availability: >-
+  Open to developer relations, developer experience and docs roles. Remote from India.
+
+# Label and target of the main call to action next to the social links.
+cta_label: Email me
+cta_url: mailto:dayitvagoel@gmail.com
+
+# Longer "About" copy used on /about. One list item per paragraph.
+about:
+  - >-
+    I help developers ship on new protocols, through documentation, direct support
+    and hackathons. I came up through the Uniswap Hooks Incubator in 2024, then
+    joined Uniswap Foundation and Uniswap Labs to support the developers who came after me.
+  - >-
+    Over 16 months there I wrote the v4 SDK swap guides, revised the v4 hooks and
+    contract guides, answered 2,000+ developer questions on Discord and Telegram
+    (usually within the hour), and worked with teams such as Lido, 0x and EtherFi on their integrations.
+    I ran workshops and weekly developer syncs, and mentored and judged at hackathons
+    from Taipei to New York.
+  - >-
+    I still build: 11 hackathon projects with sponsor prizes, most recently at
+    ETHGlobal Tokyo, plus open source contributions to Coinbase AgentKit and GOAT.
+    Before Uniswap I wrote smart contracts at Questbook and co-founded Liquibrium,
+    a stablecoin exchange on Tezos.

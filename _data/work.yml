@@ -3,12 +3,53 @@
 #         blurb (optional), logo (optional URL — if omitted, a monogram renders instead),
 #         url (optional — makes the title clickable),
 #         category: one of "work" | "fellowship" | "education"
+#         highlights (optional list) — bullet points under the blurb
+#         links (optional list of {label, url}) — blue "↗ label" chips
 - company: Uniswap Foundation & Uniswap Labs
   title: Developer Support Associate / Consultant
   category: work
   start: Jan 2025
   end: Apr 2026
   logo: /assets/img/logos/uniswap-foundation.jpg
+  blurb: >-
+    Brought in to help developers build on Uniswap v4. The role grew into
+    documentation engineering, developer guides, inbound technical requests,
+    and mentoring and judging at hackathons.
+  highlights:
+    - >-
+      Wrote the v4 SDK guides for quoting, single-hop swaps and multi-hop swaps,
+      and revised 12 v4 contract guides covering hooks, position management and swapping.
+    - >-
+      Resolved 2,000+ developer support messages on Discord and Telegram, mostly on
+      liquidity and position management, swaps and routing, deployments, and SDK
+      and indexing issues.
+    - >-
+      Most active responder in Uniswap's Discord developer channels: in an 11-week
+      sample (Apr to Jul 2025) I wrote 450+ replies to 160 developers, with a median
+      reply time under an hour and 92% answered within a day.
+    - >-
+      Worked directly with ecosystem teams including Lido, 0x and EtherFi on protocol
+      integrations, and handled technical requests from L2s and auditors such as
+      ZKsync, Sherlock and QuillAudits.
+    - >-
+      Merged 15 pull requests into the Uniswap docs and reviewed 60+ contributions
+      from community developers.
+    - >-
+      Hosted weekly developer syncs, co-presented the ETHGlobal New Delhi workshop
+      on v4 hooks, and turned recurring support questions into documentation fixes.
+    - >-
+      Mentored and judged for Uniswap at 12 hackathons.
+  links:
+    - label: v4 SDK swap guides
+      url: https://developers.uniswap.org/docs/sdks/v4/guides/swapping/quoting
+    - label: v4 hooks guides
+      url: https://developers.uniswap.org/docs/protocols/v4/guides/hooks/your-first-hook
+    - label: workshop recording
+      url: https://www.youtube.com/watch?v=wcKtMV8Ek_c
+    - label: workshop (online edition)
+      url: https://www.youtube.com/watch?v=myxGCAmd37k
+    - label: docs pull requests
+      url: https://github.com/Uniswap/docs/pulls?q=is%3Apr+author%3ADayitva
 
 - company: Questbook
   title: Web3 Software Engineer
@@ -16,6 +57,10 @@
   start: Jan 2023
   end: Jun 2023
   logo: /assets/img/logos/questbook.jpg
+  blurb: >-
+    Built grant infrastructure: a reviewer consensus safeguard that blocks payouts
+    until approval thresholds are met, and a privacy-preserving Twitter verification
+    provider on Reclaim that proves follower counts without revealing identity.
 
 - company: Liquibrium
   title: Co-Founder
@@ -23,6 +68,13 @@
   start: Aug 2021
   end: Jan 2023
   logo: /assets/img/logos/liquibrium.jpg
+  blurb: >-
+    A decentralized stablecoin exchange on Tezos, written in SmartPy with a Taquito
+    frontend. Received $45,000 in equity-free grants and mentorship support from
+    TZAPAC, Kolibri and Antler.
+  links:
+    - label: contracts
+      url: https://github.com/Dayitva/StableSwap
 
 - company: International Institute of Information Technology, Hyderabad
   title: Teaching Assistant
@@ -54,8 +106,8 @@
   start: Jan 2022
   end: May 2022
   blurb: >-
-    Selected for the first cohort (8 out of 2,400+ applications) of a program
-    backing college-stage founders.
+    Selected for the first cohort of a program backing college-stage founders:
+    19 student founders across 8 teams, from 2,400+ applications.
   logo: /assets/img/logos/antler.jpg
 
 - company: Tezos India

@@ -46,9 +46,11 @@ Three content types, each with a distinct URL scheme (see `_config.yml` `default
 
 Structured content lives in `_data/` so new entries are one-line YAML edits, not HTML:
 
-- `_data/about.yml` — `name`, `tagline`, `bio`, `about` (all hand-authored copy for homepage + /about).
+- `_data/about.yml` — `name`, `tagline`, `bio`, `availability`, `cta_label` / `cta_url`, and `about` (a list, one item per paragraph). All hand-authored copy for homepage + /about. The tagline also feeds the homepage `<title>`.
+- `_data/selected.yml` — the "Selected work" feed at the top of the homepage (4-5 strongest links).
+- `_data/opensource.yml` — open source contributions on /about (`kind="link"`).
 - `_data/social.yml` — the link row on the homepage and /about.
-- `_data/work.yml` — work experience (rendered on /about via `SectionFeed.html` with `kind="work"`).
+- `_data/work.yml` — work experience (rendered on /about via `SectionFeed.html` with `kind="work"`). Optional `highlights:` (bullets) and `links:` (label + url chips) per entry.
 - `_data/volunteering.yml` — volunteering list (same include, `kind="volunteering"`).
 - `_data/hackathons.yml` — rendered on /hackathons and as "Recent builds" on the homepage.
 - `_data/hacker_houses.yml` — rendered on /hacker-houses.
@@ -105,3 +107,7 @@ Section headings (`.manuscript-numbered .section-heading`) render as big red low
 Work-experience logos use Simple Icons via jsdelivr (`cdn.jsdelivr.net/npm/simple-icons@v11/icons/<slug>.svg`) or files in `assets/img/logos/`; companies without a logo fall back to a single-letter monogram tile (`.row-emblem.monogram`).
 
 Volunteering entries that repeat across years use a `cohorts:` list (year, dates, certificate) instead of separate entries; `SectionFeed.html` renders each year as a chip, linked when a certificate exists.
+
+### Résumé
+
+`assets/resume.pdf` is generated from `utilities/resume.html` (one A4 page) with headless Chrome; the command is in the comment at the top of that file. Numbers there, in `_data/about.yml`, `_data/work.yml` and in `presentation.html` (the deck has its own hard-coded copy) must agree, so change them together.

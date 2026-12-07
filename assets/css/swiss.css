@@ -776,3 +776,61 @@ body.manuscript #copyright-notice {
     body.manuscript .section-feed-row,
     body.manuscript .mini-feed-row { transition: none; }
 }
+
+/* ------------------------------------------------- availability + CTA */
+
+/* One line under the bio saying what roles are wanted. */
+body.manuscript .home-availability {
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.5;
+    color: var(--sw-ink);
+    max-width: 40rem;
+    margin-bottom: 1.4rem;
+    padding-left: 0.9rem;
+    border-left: 6px solid var(--sw-yellow);
+}
+
+/* The main call to action: the social pill, filled red. */
+body.manuscript .home-social a.home-cta,
+body.manuscript .home-social a.home-cta:not(.navbar-item):not(.mini-feed-row):not(.mini-feed-more):not(.button):not(.sponsor-chip--link):not(.section-feed-row):not(.book-card) {
+    background: var(--sw-red);
+    border-color: var(--sw-red);
+    color: #fff;
+}
+body.manuscript .home-social a.home-cta:hover,
+body.manuscript .home-social a.home-cta:not(.navbar-item):not(.mini-feed-row):not(.mini-feed-more):not(.button):not(.sponsor-chip--link):not(.section-feed-row):not(.book-card):hover {
+    background: var(--sw-blue);
+    border-color: var(--sw-blue);
+    color: #fff;
+    box-shadow: 5px 5px 0 var(--sw-line);
+}
+
+/* Selected work: a full-width feed above the two-column feeds. */
+body.manuscript .mini-feed.home-selected { margin: 0 0 3rem; }
+
+/* Bullet points under a work entry. */
+body.manuscript .section-feed-highlights {
+    list-style: none;
+    margin: 0.6rem 0 0.8rem;
+    padding: 0;
+    max-width: 42rem;
+}
+body.manuscript .section-feed-highlights li {
+    position: relative;
+    padding-left: 1.1rem;
+    margin: 0 0 0.45rem;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    line-height: 1.55;
+    color: var(--sw-sub);
+}
+body.manuscript .section-feed-highlights li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.6em;
+    width: 6px;
+    height: 6px;
+    background: var(--sw-ink);
+}

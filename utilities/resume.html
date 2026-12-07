@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<!--
+  Source for assets/resume.pdf. Edit here, then regenerate the PDF:
+
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new \
+      --no-pdf-header-footer --print-to-pdf=assets/resume.pdf utilities/resume.html
+
+  Keep it to one A4 page. utilities/ is excluded from the Jekyll build.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dayitva Goel · Résumé</title>
+<style>
+  @page { size: A4; margin: 11mm 13mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 8.9pt; line-height: 1.34; color: #111; }
+  a { color: inherit; text-decoration: none; }
+  header { border-bottom: 2px solid #111; padding-bottom: 6pt; margin-bottom: 7pt; }
+  h1 { font-size: 22pt; font-weight: 800; letter-spacing: -0.02em; line-height: 1; }
+  .role { font-size: 10.5pt; font-weight: 700; margin-top: 3pt; }
+  .contact { margin-top: 4pt; color: #333; }
+  .contact a { border-bottom: 0.5pt solid #999; }
+  .summary { margin-top: 5pt; }
+  h2 { font-size: 8.4pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.09em; color: #c4161c; margin: 8pt 0 3pt; }
+  .job { margin-bottom: 5pt; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 10pt; }
+  .org { font-weight: 800; font-size: 9.6pt; }
+  .title { font-weight: 400; }
+  .date { white-space: nowrap; color: #444; font-size: 8.4pt; }
+  ul { list-style: none; margin-top: 1.5pt; }
+  li { position: relative; padding-left: 9pt; margin-bottom: 1.2pt; }
+  li::before { content: ""; position: absolute; left: 0; top: 0.5em; width: 3.2pt; height: 3.2pt; background: #111; }
+  b { font-weight: 700; }
+  .links a { border-bottom: 0.5pt solid #999; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Dayitva Goel</h1>
+  <p class="role">Developer Relations &amp; Docs Engineer</p>
+  <p class="contact">
+    <a href="mailto:dayitvagoel@gmail.com">dayitvagoel@gmail.com</a> ·
+    <a href="https://dayitva.github.io">dayitva.github.io</a> ·
+    <a href="https://github.com/Dayitva">github.com/Dayitva</a> ·
+    <a href="https://linkedin.com/in/dayitvagoel">linkedin.com/in/dayitvagoel</a> ·
+    <a href="https://x.com/dayitva_goel">x.com/dayitva_goel</a> ·
+    India, remote
+  </p>
+  <p class="summary">
+    I help developers ship on new protocols through documentation, direct support and hackathons.
+    16 months supporting teams building on Uniswap v4; mentor or judge at 16 hackathons and builder at 11.
+  </p>
+</header>
+
+<h2>Experience</h2>
+
+<div class="job">
+  <div class="row"><span><span class="org">Uniswap Foundation &amp; Uniswap Labs</span> · <span class="title">Developer Support Associate / Consultant</span></span><span class="date">Jan 2025 – Apr 2026</span></div>
+  <ul class="links">
+    <li>Wrote the <a href="https://developers.uniswap.org/docs/sdks/v4/guides/swapping/quoting"><b>Uniswap v4 SDK guides</b></a> for quoting, single-hop swaps and multi-hop swaps, and revised <b>12 v4 contract guides</b> covering hooks, position management and swapping.</li>
+    <li>Resolved <b>2,000+ developer support messages</b> on Discord and Telegram. Most active responder in Uniswap's Discord developer channels: in an 11-week sample, <b>450+ replies to 160 developers</b> with a <b>median reply time under an hour</b>.</li>
+    <li>Worked directly with ecosystem teams including <b>Lido, 0x and EtherFi</b> on protocol integrations, and handled technical requests from L2s and auditors such as <b>ZKsync, Sherlock and QuillAudits</b>.</li>
+    <li>Merged <a href="https://github.com/Uniswap/docs/pulls?q=is%3Apr+author%3ADayitva"><b>15 pull requests</b></a> into the Uniswap docs and reviewed <b>60+ community contributions</b>; turned recurring support questions into documentation fixes.</li>
+    <li>Co-presented the workshop <a href="https://www.youtube.com/watch?v=wcKtMV8Ek_c"><b>Uniswap v4: Exploring New Possibilities</b></a> at ETHGlobal New Delhi and hosted weekly developer syncs.</li>
+    <li>Mentored and judged for Uniswap at <b>12 hackathons</b>, including ETHGlobal Taipei, New York, New Delhi, Cannes, Tokyo and Mumbai, HackMoney and Base Batches.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="row"><span><span class="org">Questbook</span> · <span class="title">Web3 Software Engineer</span></span><span class="date">Jan 2023 – Jun 2023</span></div>
+  <ul>
+    <li>Built a reviewer consensus safeguard that blocks grant payouts until approval thresholds are met.</li>
+    <li>Built a privacy-preserving Twitter verification provider on Reclaim that proves follower counts without revealing identity.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="row"><span><span class="org">Liquibrium</span> · <span class="title">Co-Founder, Smart Contract Developer</span></span><span class="date">Aug 2021 – Jan 2023</span></div>
+  <ul>
+    <li>Built a decentralized stablecoin exchange on Tezos (SmartPy contracts, Taquito frontend).</li>
+    <li>Received <b>$45,000 in equity-free grants</b> and mentorship support from TZAPAC, Kolibri and Antler.</li>
+  </ul>
+</div>
+
+<h2>Hackathons &amp; Open Source</h2>
+<ul class="links">
+  <li><b>11 hackathon builds with sponsor prizes</b>, including: <a href="https://ethglobal.com/showcase/betonbuild-rsvjq">BetOnBuild</a> (ETHGlobal Singapore: 1inch 1st place, Pyth); <a href="https://ethglobal.com/showcase/reputation-microrollup-827e5">Reputation MicroRollup</a> (ETHIndia 2023: The Graph 1st place, 1inch 2nd place, Scroll); <a href="https://ethglobal.com/showcase/cleverly-using-money-pogqu">Cleverly Using Money</a> (ETHGlobal Buenos Aires: 1inch 2nd place); <a href="https://ethglobal.com/showcase/waterfall-2ka35">Waterfall</a> (ETHGlobal New York: ASI Alliance 3rd place); <a href="https://ethglobal.com/showcase/safeguard-5uav2">SafeGuard</a> (ETHIndia 2022: Top 10 Finalist, Safe 2nd place); AA Dashboard (Safe hackathon: Covalent 1st place).</li>
+  <li><b>Open source:</b> Superfluid stream actions for <a href="https://github.com/coinbase/agentkit/pull/143">Coinbase AgentKit</a>, Superfluid read functions for the <a href="https://github.com/goat-sdk/goat/pull/315">GOAT agent framework</a>, and docs fixes for <a href="https://github.com/MetaMask/metamask-docs/pull/2608">MetaMask</a> and <a href="https://github.com/relayprotocol/relay-docs/pull/355">Relay</a>.</li>
+  <li><b>Writing:</b> BuidlGuidl CTF walkthroughs for the Bangkok, Buenos Aires and Mumbai editions, at dayitva.github.io/notes.</li>
+  <li><b>Residencies:</b> Uniswap Hooks Incubator (2024), Superfluid Frontier Guild S2 and S3, Based House, Capx Casa, Stackr and Arweave India hacker houses.</li>
+</ul>
+
+<h2>Teaching &amp; Community</h2>
+<ul>
+  <li><b>Section Leader, Stanford Code in Place</b> (2021, 2023 – 2026): taught weekly Python sections of 10-15 students across five cohorts.</li>
+  <li><b>Teaching Assistant, IIIT Hyderabad</b> (2023): one of two TAs for a 90-student statistics course; set and graded assignments, quizzes and projects.</li>
+  <li><b>Fellowships:</b> Antler India Fellowship (first cohort, 19 founders from 2,400+ applications), Tezos India Fellowship 2.0, KERNEL Block 3, Secureum Bootcamp (top 128; audited SushiSwap BentoBox).</li>
+</ul>
+
+<h2>Education</h2>
+<div class="job">
+  <div class="row"><span><span class="org">IIIT Hyderabad</span> · <span class="title">B.Tech in Computer Science Engineering, CGPA 8.77</span></span><span class="date">2019 – 2023</span></div>
+  <ul>
+    <li>Mitacs Globalink research intern at Polytechnique Montréal (2022): converting legal agreements into executable smart contracts.</li>
+  </ul>
+</div>
+
+</body>
+</html>

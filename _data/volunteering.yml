@@ -11,7 +11,7 @@
   blurb: >-
     Stanford University's 6-week intro to Python (based on the first half of CS106A).
     In every cohort, I prepared and taught a weekly section
-    of 10-12 students, ran student hangouts, and gave feedback on assignments.
+    of 10-15 students, ran student hangouts, and gave feedback on assignments.
   # One row per cohort. `certificate` renders the year as a link chip;
   # leave it blank and the year renders as a plain chip.
   cohorts:

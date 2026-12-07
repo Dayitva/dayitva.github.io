@@ -30,9 +30,12 @@
 <html lang="en">
 
 <head>
+    <meta charset="utf-8">
     <meta content="width=device-width, initial-scale=1" name="viewport" />
     <meta content="{{ site.url }}/about/" property="article:author">
-    <meta property="og:image" content="../assets/img/OGImg.png">
+    <meta property="og:image" content="{{ site.url }}/assets/img/OGImg.png">
+    <meta name="description" content="{{ site.description }}">
+    <meta property="og:description" content="{{ site.description }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap"
@@ -46,7 +49,7 @@
     <meta content="{{ site.url }}{{ page.url }}" property="og:url">
     {%- endif -%}
 
-    <title>{{page.title}} - {{site.heading}}</title>
+    <title>{% if page.permalink == "/" %}{{ site.data.about.name }} · {{ site.data.about.tagline | replace: " | ", " & " }}{% else %}{{ page.title }} · {{ site.data.about.name }}{% endif %}</title>
     <script data-host="https://microanalytics.io" data-dnt="false" src="https://microanalytics.io/js/script.js" id="ZwSg9rf6GA" async defer></script>
     <link rel="canonical" href="{{site.url}}{{page.url}}" />
     <link rel="apple-touch-icon" href="{{ site.baseurl }}/assets/img/profile.png">

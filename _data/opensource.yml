@@ -1,0 +1,38 @@
+# Open source contributions, newest first. Rendered on /about (kind="link").
+# Fields: name, url, meta (repo or context), date, blurb (optional)
+- name: Uniswap docs
+  url: https://github.com/Uniswap/docs/pulls?q=is%3Apr+author%3ADayitva
+  meta: Uniswap/docs · Uniswap/docs-content
+  date: 2025 – 2026
+  blurb: >-
+    15 merged pull requests, including the v4 SDK swap guides and a revision of
+    12 v4 contract guides, plus reviews on 60+ community pull requests.
+
+- name: Relay docs
+  url: https://github.com/relayprotocol/relay-docs/pull/355
+  meta: relayprotocol/relay-docs
+  date: Jul 2026
+  blurb: >-
+    Updated the useTokenList guide to the current currencies API.
+
+- name: MetaMask docs
+  url: https://github.com/MetaMask/metamask-docs/pull/2608
+  meta: MetaMask/metamask-docs
+  date: Jan 2026
+  blurb: >-
+    Corrected the token used in the native token guide.
+
+- name: Superfluid read functions for GOAT
+  url: https://github.com/goat-sdk/goat/pull/315
+  meta: goat-sdk/goat
+  date: Feb 2025
+  blurb: >-
+    Extended the Superfluid plugin of the GOAT agent framework with new read functions.
+
+- name: Superfluid actions for Coinbase AgentKit
+  url: https://github.com/coinbase/agentkit/pull/143
+  meta: coinbase/agentkit
+  date: Jan 2025
+  blurb: >-
+    Added create, update and delete actions for Superfluid money streams, so
+    AgentKit agents can manage streaming payments.

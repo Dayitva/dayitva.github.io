@@ -64,11 +64,43 @@
                 {%- if entry.blurb -%}
                     <p class="section-feed-blurb">{{ entry.blurb }}</p>
                 {%- endif -%}
+                {%- if entry.highlights -%}
+                    <ul class="section-feed-highlights">
+                        {%- for h in entry.highlights -%}
+                            <li>{{ h }}</li>
+                        {%- endfor -%}
+                    </ul>
+                {%- endif -%}
+                {%- if entry.links -%}
+                    <span class="sponsor-chips">
+                        {%- for l in entry.links -%}
+                            <a class="sponsor-chip sponsor-chip--link" href="{{ l.url }}">↗ {{ l.label }}</a>
+                        {%- endfor -%}
+                    </span>
+                {%- endif -%}
             </div>
             <div class="section-feed-aside">
                 {{ entry.start }}{% if entry.end and entry.end != entry.start %} – {{ entry.end }}{% endif %}
             </div>
         </div>
+
+    {%- when "link" -%}
+        {%- comment -%} A plain linked row: title, meta line, blurb, date. Used for open source. {%- endcomment -%}
+        <a class="section-feed-row" href="{{ entry.url }}">
+            {% include RingMarker.html %}
+            <div class="section-feed-main">
+                <span class="section-feed-title">{{ entry.name }}</span>
+                {%- if entry.meta -%}
+                    <span class="section-feed-meta">{{ entry.meta }}</span>
+                {%- endif -%}
+                {%- if entry.blurb -%}
+                    <p class="section-feed-blurb">{{ entry.blurb }}</p>
+                {%- endif -%}
+            </div>
+            {%- if entry.date -%}
+                <div class="section-feed-aside">{{ entry.date }}</div>
+            {%- endif -%}
+        </a>
 
     {%- when "project" -%}
         <a class="section-feed-row project-row" href="{{ entry.url | relative_url }}">

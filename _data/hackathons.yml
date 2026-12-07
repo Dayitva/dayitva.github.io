@@ -31,8 +31,9 @@
   date: Nov 2025
   role: built
   url: https://ethglobal.com/showcase/cleverly-using-money-pogqu
+  demo: https://cum-app.vercel.app/
   sponsors:
-    - 1inch
+    - 1inch · Build an Aqua App · 2nd place
   photos:
     - assets/img/ETHGlobalPics/ETHGlobal Buenos Aires 2025/Me and Rashid after demo .jpg
     - assets/img/ETHGlobalPics/ETHGlobal Buenos Aires 2025/During 1inch demo.jpg
@@ -44,8 +45,8 @@
   role: built
   url: https://ethglobal.com/showcase/waterfall-2ka35
   sponsors:
-    - ASA
-    - Flow
+    - ASI Alliance · 3rd place
+    - Flow · Builder Pool
   photos:
     - assets/img/ETHGlobalPics/ETHGlobal New York 2025/Hacker/Me and Divyansh after demo.jpg
     - assets/img/ETHGlobalPics/ETHGlobal New York 2025/Hacker/Me and Divyansh at dinner.jpg
@@ -57,7 +58,7 @@
   role: built
   url: https://ethglobal.com/showcase/liquid-kzmsj
   sponsors:
-    - 1inch
+    - 1inch · Fusion+ · 3rd place
   photos:
     - assets/img/ETHGlobalPics/ETHGlobal Bangkok 2024/The entire team.jpg
     - assets/img/ETHGlobalPics/ETHGlobal Bangkok 2024/Me, Melke and Divyansh.jpg
@@ -69,10 +70,10 @@
   role: built
   url: https://ethglobal.com/showcase/betonbuild-rsvjq
   sponsors:
-    - 1inch
+    - 1inch · Token Plugins · 1st place
+    - Pyth · Most Innovative Use of Entropy
     - AirDao
     - Flow
-    - Pyth
     - WorldCoin
   photos:
     - assets/img/ETHGlobalPics/ETHGlobal Singapore 2024/Me and Lucifer after demo.jpg
@@ -93,16 +94,17 @@
   role: built
   url: https://devfolio.co/projects/tinyraise-761c
   sponsors:
-    - Purple DAO
+    - Purple DAO · Farcaster Frames · 2nd place
 
 - name: Reputation MicroRollup
   event: ETHIndia 2023
   date: Dec 2023
   role: built
   url: https://ethglobal.com/showcase/reputation-microrollup-827e5
+  demo: https://vouch-ui.vercel.app/
   sponsors:
-    - 1inch
-    - Graph
+    - The Graph · Best Use of Subgraph · 1st place
+    - 1inch · Token Plugins · 2nd place
     - Scroll
   photos:
     - assets/img/ETHGlobalPics/ETHIndia 2023/Me and Richik after demo.jpg
@@ -114,8 +116,8 @@
   role: built
   url: https://github.com/Dayitva/aa-dashboard
   sponsors:
+    - Covalent · 1st place
     - Safe
-    - Covalent
 
 - name: FlowFunds
   event: ETHforAll
@@ -134,7 +136,7 @@
   youtube: https://www.youtube.com/live/9rieTya8Yds?t=4198s
   sponsors:
     - Top 10 Finalist
-    - Safe
+    - Safe · 2nd place
   photos:
     - assets/img/ETHGlobalPics/ETHIndia 2022/After hackathon demo.jpg
     - assets/img/ETHGlobalPics/ETHIndia 2022/Hackathon demo.jpg
@@ -150,6 +152,9 @@
   role: both
   url: https://ethglobal.com/events/mumbai
   affiliation: Uniswap
+  extra_roles:
+    - affiliation: ETHGlobal
+      role: judged
 
 - event: ETHGlobal Tokyo
   date: Sep 2026
@@ -169,7 +174,7 @@
   url: https://ethglobal.com/events/hackmoney2026
   affiliation: Uniswap
 
-- event: Octant DeFi Hackathon 
+- event: Octant DeFi Hackathon
   date: Nov 2025
   role: both
   url: https://octant.devfolio.co/
@@ -199,14 +204,8 @@
     - assets/img/ETHGlobalPics/ETHGlobal New York 2025/Judge/Talking at booth.jpg
     - assets/img/ETHGlobalPics/ETHGlobal New York 2025/Judge/Me at booth pt.2.jpg
 
-- event: EulerSwap Builder Competition
-  date: Apr 2025
-  role: mentored
-  url: https://eulerswap.encode.club/
-  affiliation: Uniswap
-
 - event: Zora Coinathon
-  date: June 2025
+  date: Jun 2025
   role: mentored
   url: https://coinathon.encode.club/
   affiliation: Uniswap
@@ -215,6 +214,12 @@
   date: May 2025
   role: both
   url: https://basebatches.xyz/
+  affiliation: Uniswap
+
+- event: EulerSwap Builder Competition
+  date: Apr 2025
+  role: mentored
+  url: https://eulerswap.encode.club/
   affiliation: Uniswap
 
 - event: ETHGlobal Taipei
